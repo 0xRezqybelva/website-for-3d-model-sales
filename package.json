@@ -1,0 +1,34 @@
+{
+  "name": "website-for-3d-model-sales",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node --env-file=.env.local tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@aws-sdk/s3-request-presigner": "^3.1197.0",
+    "@electric-sql/pglite": "^0.6.4",
+    "@google/model-viewer": "^4.4.0",
+    "next": "^16.5.3",
+    "postgres": "^4.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "standardwebhooks": "^1.4.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9"
+  }
+}
